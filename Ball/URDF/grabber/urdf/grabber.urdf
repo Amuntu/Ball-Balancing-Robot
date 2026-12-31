@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="grabber">
+  <link
+    name="base_servo">
+    <inertial>
+      <origin
+        xyz="0.00326965028543188 0.01715 -0.00286054156668925"
+        rpy="0 0 0" />
+      <mass
+        value="0.00326910391894362" />
+      <inertia
+        ixx="2.28628760840815E-07"
+        ixy="-1.02171908103429E-22"
+        ixz="-9.14618032126959E-09"
+        iyy="6.77469376492518E-07"
+        iyz="4.73271029895533E-22"
+        izz="4.5374427153012E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/base_servo.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/base_servo.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="g1">
+    <inertial>
+      <origin
+        xyz="0.00523017422430272 8.85489195143977E-07 -0.00504999999999989"
+        rpy="0 0 0" />
+      <mass
+        value="0.000692851771545801" />
+      <inertia
+        ixx="8.02015157314835E-09"
+        ixy="-1.37874784775834E-12"
+        ixz="9.96076775735185E-24"
+        iyy="4.97746514809872E-08"
+        iyz="-4.252265309214E-24"
+        izz="5.70730824587753E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="g1"
+    type="revolute">
+    <origin
+      xyz="-0.00515 0.0173 0"
+      rpy="-1.5708 0.00072206 -3.1416" />
+    <parent
+      link="base_servo" />
+    <child
+      link="g1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="g111">
+    <inertial>
+      <origin
+        xyz="-0.000406258029482114 1.4134526882259E-14 0.00374999999999992"
+        rpy="0 0 0" />
+      <mass
+        value="0.00138463926150869" />
+      <inertia
+        ixx="1.0014417470663E-08"
+        ixy="-9.28510237590774E-22"
+        ixz="-3.83735041658915E-23"
+        iyy="1.13862011003998E-07"
+        iyz="1.3913572148642E-24"
+        izz="1.09109374282085E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g111.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g111.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="g111"
+    type="revolute">
+    <origin
+      xyz="0.018855 0.015688 -0.0088"
+      rpy="0 0 1.7686" />
+    <parent
+      link="g1" />
+    <child
+      link="g111" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="e1">
+    <inertial>
+      <origin
+        xyz="-0.00438105134189178 -0.00374999999999984 -2.17742490704609E-14"
+        rpy="0 0 0" />
+      <mass
+        value="0.000279527653166636" />
+      <inertia
+        ixx="2.27787554850401E-09"
+        ixy="2.10405736304159E-26"
+        ixz="1.35709319246981E-25"
+        iyy="2.14310776511421E-09"
+        iyz="1.87923655600375E-25"
+        izz="2.00440685532546E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/e1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/e1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="e1"
+    type="revolute">
+    <origin
+      xyz="0.016 0 0"
+      rpy="-1.5708 0 -1.7828" />
+    <parent
+      link="g111" />
+    <child
+      link="e1" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="g2">
+    <inertial>
+      <origin
+        xyz="-0.0050103040929895 -0.000260079680161078 -0.00125000000000017"
+        rpy="0 0 0" />
+      <mass
+        value="0.000736282194342767" />
+      <inertia
+        ixx="8.21039798735275E-09"
+        ixy="-2.26034918658721E-09"
+        ixz="-6.01947931202503E-22"
+        iyy="5.12828907552315E-08"
+        iyz="-1.10832060684173E-22"
+        izz="5.87263281234772E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="g2"
+    type="revolute">
+    <origin
+      xyz="0.00973 0.0211 0"
+      rpy="-1.5708 -0.051595 3.1416" />
+    <parent
+      link="base_servo" />
+    <child
+      link="g2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="g222">
+    <inertial>
+      <origin
+        xyz="-0.000406258029413837 -1.38777878078145E-15 0.00374999999999984"
+        rpy="0 0 0" />
+      <mass
+        value="0.00138463926150869" />
+      <inertia
+        ixx="1.0014417470663E-08"
+        ixy="-5.45939204284998E-23"
+        ixz="1.70030308776958E-22"
+        iyy="1.13862011003999E-07"
+        iyz="3.77469445717839E-23"
+        izz="1.09109374282085E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g222.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g222.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="g222"
+    type="revolute">
+    <origin
+      xyz="-0.01945 0.014649 -0.005"
+      rpy="0 0 1.4126" />
+    <parent
+      link="g2" />
+    <child
+      link="g222" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="e2">
+    <inertial>
+      <origin
+        xyz="-3.15025783237388E-15 0.00438105134190333 0.00374999999999967"
+        rpy="0 0 0" />
+      <mass
+        value="0.000279527653166635" />
+      <inertia
+        ixx="2.00440685532545E-09"
+        ixy="-1.06305633410135E-24"
+        ixz="-1.92732517256773E-25"
+        iyy="2.277875548504E-09"
+        iyz="1.40591851768841E-25"
+        izz="2.14310776511421E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/e2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/e2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="e2"
+    type="revolute">
+    <origin
+      xyz="0.016 0 0"
+      rpy="0 0 -2.9454" />
+    <parent
+      link="g222" />
+    <child
+      link="e2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="g11">
+    <inertial>
+      <origin
+        xyz="-0.0100000000000032 0.00125 6.62317423127945E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.000340055306333271" />
+      <inertia
+        ixx="8.89438597008002E-10"
+        ixy="-4.89158752549553E-25"
+        ixz="6.59159550628194E-25"
+        iyy="1.60551835499125E-08"
+        iyz="3.16431657415953E-25"
+        izz="1.5519969230335E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g11.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g11.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="g11"
+    type="revolute">
+    <origin
+      xyz="-0.00515 0.0211 -0.012"
+      rpy="0 0.084617 0" />
+    <parent
+      link="base_servo" />
+    <child
+      link="g11" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="g22">
+    <inertial>
+      <origin
+        xyz="0.0099999999999996 0.00125 4.9439619065339E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.00034005530633327" />
+      <inertia
+        ixx="8.89438597008E-10"
+        ixy="-1.96920705987365E-24"
+        ixz="3.18593782803627E-24"
+        iyy="1.60551835499125E-08"
+        iyz="2.58425430146267E-25"
+        izz="1.5519969230335E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g22.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://grabber/meshes/g22.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="g22"
+    type="revolute">
+    <origin
+      xyz="0.00962 0.0211 -0.012"
+      rpy="0 -0.087461 0" />
+    <parent
+      link="base_servo" />
+    <child
+      link="g22" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>

@@ -1,0 +1,1 @@
+controller_joint_names: ['', 'q1', 'q12', 'q_ball1', 'q_ball2', 'q22', 'q2', 'q3', 'q32', 'q_ball3', ]
